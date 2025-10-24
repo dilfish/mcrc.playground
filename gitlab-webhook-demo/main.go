@@ -99,7 +99,7 @@ func webhookHandler(expectedToken string) http.HandlerFunc {
 		fmt.Println("\nFull Payload:")
 		prettyJSON, _ := json.MarshalIndent(payload.Raw, "", "  ")
 		fmt.Println(string(prettyJSON))
-		fmt.Println("===============================\n")
+		fmt.Println("===============================")
 
 		w.WriteHeader(http.StatusOK)
 		w.Write([]byte(`{"status":"success"}`))
